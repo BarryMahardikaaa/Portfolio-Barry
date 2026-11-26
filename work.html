@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Work Archive | Ahmad Barry Mahardika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav>
+      <div class="wrap">
+        <a class="logo" href="index.html">BARRY</a>
+        <div class="links">
+          <a href="index.html">Back to home</a>
+        </div>
+        <div class="nav-right">
+          <button class="tbtn" id="lt" aria-label="Change language">ID</button
+          ><button class="tbtn" id="tt" aria-label="Toggle theme">Theme</button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="wrap">
+      <div class="page-head">
+        <a class="back" href="index.html#work">← Back</a>
+        <h1>Work archive</h1>
+        <p>Social media content, posters, and banners.</p>
+        <div class="filters" role="group" aria-label="Categories">
+          <button data-cat="social">Social Media</button>
+          <button data-cat="poster">Poster</button>
+          <button data-cat="banner">Banner</button>
+        </div>
+      </div>
+
+      <!--
+    HOW TO ADD YOUR OWN WORK
+    1. Put the image in assets/works/  (example: assets/works/poster-01.webp or .jpg)
+    2. Copy one <figure class="frame"> block into the right category
+       (data-panel="social", "poster" or "banner") and change:
+       the image path, alt text, title, and the watermark (logo + "Edited with ...").
+       Logos: assets/logos/figma.png, canva.png, affinity.png
+    3. The watermark only shows when the mouse is over the design.
+    4. When a category has real work, delete its dashed "Coming soon" frames.
+  -->
+
+      <div class="masonry" data-panel="social" hidden>
+        <div class="frame soon r45"><span>Coming soon</span></div>
+        <div class="frame soon r11"><span>Coming soon</span></div>
+      </div>
+
+      <div class="masonry" data-panel="poster" hidden>
+        <div class="frame soon r45"><span>Coming soon</span></div>
+        <div class="frame soon r45"><span>Coming soon</span></div>
+      </div>
+
+      <div class="masonry" data-panel="banner" hidden>
+        <figure class="frame">
+          <a
+            class="shot"
+            href="assets/works/linkedin-cover.webp"
+            data-lightbox
+            aria-label="View LinkedIn cover full size"
+          >
+            <img
+              src="assets/works/linkedin-cover.webp"
+              alt="LinkedIn cover banner: Graphic Designer, any design for you"
+              width="3200"
+              height="800"
+              loading="lazy"
+            />
+            <span class="mark"
+              ><img
+                src="assets/logos/figma.png"
+                alt=""
+                width="16"
+                height="16"
+              /><span>Edited with Figma</span></span
+            >
+          </a>
+          <figcaption><b>LinkedIn cover</b><span>Banner</span></figcaption>
+        </figure>
+      </div>
+    </main>
+
+    <div class="page-foot">© 2026 Ahmad Barry Mahardika</div>
+
+    <script src="js/lang.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
+  </body>
+</html>
